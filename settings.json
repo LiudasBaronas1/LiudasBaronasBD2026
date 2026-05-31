@@ -1,0 +1,22 @@
+{
+  "SettingsVersion": 1.2,
+  "SimMode": "Multirotor",
+  "CameraDefaults": {
+    "CaptureSettings": [
+      {
+        "ImageType": 0,
+        "Width": 640,
+        "Height": 480,
+        "FOV_Degrees": 90
+      }
+    ]
+  },
+  "Vehicles": {
+    "Drone1": { "VehicleType": "SimpleFlight", "X": 0, "Y": 0, "Z": -1 },
+    "Drone2": { "VehicleType": "SimpleFlight", "X": 4, "Y": 0, "Z": -1 },
+    "Drone3": { "VehicleType": "SimpleFlight", "X": 4, "Y": 4, "Z": -1 },
+    "Drone4": { "VehicleType": "SimpleFlight", "X": 4, "Y": -4, "Z": -1 },
+    "Drone5": { "VehicleType": "SimpleFlight", "X": 0, "Y": 4, "Z": -1 },
+    "Drone6": { "VehicleType": "SimpleFlight", "X": 0, "Y": -4, "Z": -1 }
+  }
+}
